@@ -1,0 +1,24 @@
+# /etc/systemd/system/bmelder-api.service — chạy máy chủ API như dịch vụ hệ thống
+[Unit]
+Description=BMElder Care API
+After=network.target
+
+[Service]
+Type=simple
+User=bmelder
+Group=bmelder
+WorkingDirectory=/opt/bmelder/server
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning /opt/bmelder/server/server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+# Bảo vệ hệ thống
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/bmelder/server/data
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

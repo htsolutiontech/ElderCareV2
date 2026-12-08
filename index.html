@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; manifest-src 'self'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0f6e6a">
+<meta name="robots" content="noindex, nofollow">
+<title>BMElder Care</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+<script src="vendor/qrcode.js" defer></script>
+<script src="risk.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand" id="brand">BMElder Care</div><div class="tools"><button id="tSize" type="button" class="tbtn">A</button><button id="tTheme" type="button" class="tbtn">🌙</button></div><div class="who" id="who"></div></header>
+<main id="view"><p class="loading">Đang tải…</p></main>
+<nav id="nav" class="nav hidden" aria-label="Điều hướng chính"></nav>
+<button id="mic" class="mic hidden" type="button" aria-label="Bấm để nói">🎤</button>
+<div id="listening" class="listening hidden"><span id="listenText">Đang nghe…</span><button id="stopListen" type="button">Dừng</button></div>
+<div id="overlay" class="overlay hidden" role="dialog" aria-modal="true"><div class="box" id="ovbox"></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer class="foot">Thiết kế: <a href="https://htsolutiontech.github.io/AIConsulting/" target="_blank" rel="noopener noreferrer">Mr Thuong AgenticAI</a></footer>
+<noscript><p style="padding:20px">Ứng dụng cần bật JavaScript.</p></noscript>
+</body>
+</html>

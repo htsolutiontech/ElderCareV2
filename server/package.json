@@ -1,0 +1,14 @@
+{
+  "name": "bmelder-care-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "BMElder Care — máy chủ API + cơ sở dữ liệu SQLite (không cần thư viện ngoài)",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "init": "node server.js init",
+    "backup": "node --disable-warning=ExperimentalWarning server.js backup"
+  },
+  "license": "UNLICENSED"
+}

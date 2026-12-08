@@ -1,0 +1,14 @@
+# /etc/caddy/Caddyfile — Caddy tự xin chứng chỉ HTTPS (Let's Encrypt) cho tên miền API
+# Thay api.ten-mien-cua-ban.vn bằng tên miền thật đã trỏ (bản ghi A) về IP của VPS.
+api.ten-mien-cua-ban.vn {
+	encode gzip
+	request_body {
+		max_size 2MB
+	}
+	reverse_proxy 127.0.0.1:8787
+	log {
+		output file /var/log/caddy/bmelder-api.log {
+			roll_keep 30
+		}
+	}
+}
